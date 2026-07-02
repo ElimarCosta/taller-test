@@ -35,6 +35,7 @@ curl -X POST http://localhost:8080/charges \
 ## Design notes
 
 - [docs/idempotency.md](docs/idempotency.md) — how `POST /charges` stays idempotent, why the in-memory approach is single-instance only, and what a multi-instance deployment needs.
+- [docs/session-log.md](docs/session-log.md) — the prompts that drove the hardening work and the change made in response to each.
 
 ## What's known broken
 
